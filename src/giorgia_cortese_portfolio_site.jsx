@@ -423,7 +423,6 @@ const projects = [
             <div className="grid gap-4 text-slate-700">
               <p>📍 Rome, Italy — Open to relocation</p>
               <p>📧 giorgiacortese2609@gmail.com</p>
-              <p>📞 +39 392 165 4609</p>
               <p>
                 🔗{" "}
                 <a
